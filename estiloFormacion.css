@@ -69,9 +69,13 @@
         }
 
         a {
-            color: #2453a6
+            color: #121E34;
+            text-decoration: none;
         }
-
+        p a:hover{
+            color: whitesmoke;
+            border:dotted 1px #121E34;
+        }
         *:focus-visible {
             outline: 3px solid #2475e0;
             outline-offset: 2px
@@ -100,6 +104,7 @@
         }
         footer ul li a:hover {
             color:#121E34;
+            border:dotted 1px #121E34;
             font-weight: 700;  
             transform: scale(1.25);
             transition: font-weight 0.5s, ease-out;       
