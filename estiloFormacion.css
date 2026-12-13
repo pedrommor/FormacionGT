@@ -1,0 +1,106 @@
+ *{
+    margin: 0;
+    padding: 0;
+ }
+ body {
+            font-family: Montserrat, Arial, sans-serif;
+            background: #f4f6f9;
+            color:#121E34;
+            margin: 0;
+            
+        }
+
+        .box {
+            max-width: 640px;
+            margin: 35px auto;
+            background: white;
+            padding: 30px;
+            
+            border-radius: 14px;
+            box-shadow: 0 3px 18px #0001
+        }
+
+        h1 {
+            font-size: 1.6rem
+        }
+
+        label {
+            display: block;
+            margin: 18px 0 7px;
+            font-weight: bold
+        }
+
+        select,
+        button {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 13px;
+            font-size: 1rem;
+            border-radius: 7px
+        }
+
+        select {
+            border: 1px solid #8b97a8;
+            background: white
+        }
+
+        button {
+            border: 0;
+            background: #2453a6;
+            color: white;
+            margin-top: 22px;
+            cursor: pointer
+        }
+
+        button:disabled {
+            background: #abb8c3;
+            cursor: not-allowed;
+        }
+
+        .note {
+            font-size: 0.9rem;
+            color: #526176;
+            line-height: 1.5
+        }
+
+        .status {
+            min-height: 1.4em;
+            color: #9b3d16
+        }
+
+        a {
+            color: #2453a6
+        }
+
+        *:focus-visible {
+            outline: 3px solid #2475e0;
+            outline-offset: 2px
+        }
+     footer {
+        font-size:0.9rem;
+        width: 100%; 
+        position: fixed;
+        bottom:0;
+        background-color:#526176;
+     }
+     footer p{
+        margin: 1rem;
+     }
+        footer ul {
+            list-style: none;
+           
+            display: flex;
+            justify-content: flex-end;
+            margin:0 2rem 2rem;
+            gap: 1rem;
+        }   
+        footer ul li a {
+            text-decoration: none;
+            color: white;
+        }
+        footer ul li a:hover {
+            color:#121E34;
+            font-weight: 700;  
+            transform: scale(1.25);
+            transition: font-weight 0.5s, ease-out;       
+        }
