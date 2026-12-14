@@ -69,7 +69,7 @@ async function cargarSesiones() {
           timeZone: "UTC"
       }).format(fecha);
       const fechaMayuFormated = fechaFormateada.charAt(0).toUpperCase() +
-          fechaFormatedada.slice(1);
+          fechaFormateada.slice(1);
       opcion.value = indice;
       opcion.textContent =
         `${fechaMayuFormated} - ${sesion.hora} h`;
