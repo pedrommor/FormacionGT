@@ -76,7 +76,10 @@ async function cargarSesiones() {
 
       selector.appendChild(opcion);
     });
-
+    if (sesiones.length === 1){
+      const clase = document.getElementById(sesion);
+      clase.className = 'unico';
+    }
     if (sesiones.length === 0) {
       mensaje.textContent =
         "Actualmente no hay sesiones disponibles.";
