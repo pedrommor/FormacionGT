@@ -2,10 +2,16 @@ name: Prueba automatizacion GT Motive
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [actualizar_formaciones]
 
 jobs:
   prueba:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Comprobar funcionamiento
-        run: echo "GitHub Actions funciona correctamente"
+      - name: Comprobar recepcion
+        run: |
+          echo "Evento recibido correctamente"
+          echo "Origen: ${{ github.event.client_payload.origen }}"
+          echo "Archivo: ${{ github.event.client_payload.archivo }}"
