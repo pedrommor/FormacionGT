@@ -72,7 +72,7 @@ async function cargarSesiones() {
           fechaFormatedada.slice(1);
       opcion.value = indice;
       opcion.textContent =
-        `${fechaFormateada} - ${sesion.hora} h`;
+        `${fechaMayuFormated} - ${sesion.hora} h`;
 
       selector.appendChild(opcion);
     });
