@@ -3,8 +3,8 @@ const CURSO = "GTEstimate Delfin";
 // Marketing sustituirá esta ruta por la URL pública del JSON.
 const URL_JSON = "https://gtmotivecsp.sharepoint.com/sites/FormacionProducto/_layouts/15/download.aspx?UniqueId=348989d9b9b8445db08f9014b6c68552&e=IRL5iq";
 
-const selector = document.getElementById("sesiones");
-const boton = document.getElementById("inscribirse");
+const selector = document.getElementById("sesion");
+const boton = document.getElementById("inscribir");
 const mensaje = document.getElementById("mensaje");
 
 let sesiones = [];
