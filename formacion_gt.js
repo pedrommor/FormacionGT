@@ -81,6 +81,7 @@ async function cargarSesiones() {
       selector.style.display = "none";
       const sesion = sesiones[0];
       const [anio, mes, dia] = sesion.fecha.split("-").map(Number);
+      const fecha = new Date(Date.UTC(anio, mes - 1, dia));
       const fechaFormated = new Intl.DateTimeFormat("es-ES", {
           weekday: "long",
           day: "numeric",
