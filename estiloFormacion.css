@@ -21,17 +21,17 @@
             padding: 30px;
             
             border-radius: 14px;
-            box-shadow: 0 3px 18px #0005
+            box-shadow: 0 3px 18px #0005;
         }
 
         h1 {
-            font-size: 1.6rem
+            font-size: 1.6rem;
         }
 
         label {
             display: block;
             margin: 18px 0 7px;
-            font-weight: bold
+            font-weight: bold;
         }
 
         select,
@@ -41,12 +41,12 @@
             width: 100%;
             padding: 13px;
             font-size: 1rem;
-            border-radius: 7px
+            border-radius: 7px;
         }
 
         select {
             border: 1px solid #8b97a8;
-            background: white
+            background: white;
         }
 
         button {
@@ -54,7 +54,7 @@
             background: #2453a6;
             color: white;
             margin-top: 22px;
-            cursor: pointer
+            cursor: pointer;
         }
 
         button:disabled {
@@ -65,12 +65,14 @@
         .note {
             font-size: 0.9rem;
             color: #526176;
-            line-height: 1.5
+            line-height: 1.5;
         }
 
         .status {
             min-height: 1.4em;
-            color: #9b3d16
+            color: #9b3d16;
+            margin: 2em 2em;
+            text-align: center;
         }
 
         a {
