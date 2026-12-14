@@ -19,12 +19,12 @@ jobs:
         env:
           SESIONES_JSON: ${{ toJSON(github.event.client_payload.sesiones) }}
         run: |
-          printf '%s\n' "$SESIONES_JSON" > formaciones.json
+          printf '%s\n' "$SESIONES_JSON" > formaciones_prueba.json
 
       - name: Guardar cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add formaciones.json
+          git add formaciones_prueba.json
           git diff --cached --quiet || git commit -m "Actualizar sesiones de formacion"
           git push
