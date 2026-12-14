@@ -60,10 +60,18 @@ async function cargarSesiones() {
       const opcion = document.createElement("option");
 
       const [anio, mes, dia] = sesion.fecha.split("-");
-
+      const fecha = new Date(Date.UTC(anio, mes -1, dia));
+      const fechaFormateada = new Intl.DateTimeFormat("es-ES", {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+          timeZone: "UTC"
+      }).format(fecha);
+                                                      
       opcion.value = indice;
       opcion.textContent =
-        `${dia}/${mes}/${anio} - ${sesion.hora}`;
+        `${fechaFormateada} - ${sesion.hora} h`;
 
       selector.appendChild(opcion);
     });
