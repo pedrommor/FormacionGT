@@ -76,9 +76,28 @@ async function cargarSesiones() {
 
       selector.appendChild(opcion);
     });
+    const sesionUnica = document.getElementById('sesionUnica');
     if (sesiones.length === 1){
-      const clase = document.getElementById(sesion);
-      clase.className = 'unico';
+      selector.style.display = "none";
+      const sesion = sesiones[0];
+      const [anio, mes, dia] = sesion.fecha.split("-").map(Number);
+      const fechaFormated = new Intl.DateTimeFormat("es-ES", {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+          timeZone: "UTC"
+      }).format(fecha);
+      sesionUnica.textContent = 
+        fechaFormated.charAt(0).toUpperCase() + fechaFormated.slice(1) +
+        `, a las ${sesion.hora} H`;
+      sesionUnica.style.display = "block";
+      boton.disabled = false;
+    }else{
+      selector.style.display = "block";
+      sesionUnica.style.display = "none";
+      boton.disabled = true;
+    
     }
     if (sesiones.length === 0) {
       mensaje.textContent =
@@ -103,9 +122,13 @@ selector.addEventListener("change", () => {
 });
 
 boton.addEventListener("click", () => {
-  if (selector.value === "") return;
-
-  const sesion = sesiones[Number(selector.value)];
+  let sesion;
+  if (sesiones.lenght === 1) {
+    sesion = sesiones[0];
+  }else{
+    if (selector.value === "") return;
+    sesion = sesiones[Number(selector.value)];
+  }
 
   if (sesion) {
     window.open(
