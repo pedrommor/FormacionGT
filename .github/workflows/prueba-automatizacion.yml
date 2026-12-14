@@ -1,17 +1,30 @@
-name: Prueba automatizacion GT Motive
+name: Actualizar formaciones GT Motive
 
 on:
-  workflow_dispatch:
   repository_dispatch:
     types: [actualizar_formaciones]
 
+permissions:
+  contents: write
+
 jobs:
-  prueba:
+  actualizar:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Comprobar recepcion
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Actualizar archivo JSON
+        env:
+          SESIONES_JSON: ${{ toJSON(github.event.client_payload.sesiones) }}
         run: |
-          echo "Evento recibido correctamente"
-          echo "Origen: ${{ github.event.client_payload.origen }}"
-          echo "Archivo: ${{ github.event.client_payload.archivo }}"
+          printf '%s\n' "$SESIONES_JSON" > formaciones.json
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add formaciones.json
+          git diff --cached --quiet || git commit -m "Actualizar sesiones de formacion"
+          git push
