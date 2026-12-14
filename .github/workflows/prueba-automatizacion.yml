@@ -1,0 +1,13 @@
+name: Prueba de automatización GT Motive
+
+on:
+  workflow_dispatch:
+
+jobs:
+  prueba:
+  runs-on: ubuntu-latest
+
+  steps:
+    - name: Comprobar funcionamiento
+    run: echo "GitHub Actions funciona correctamente"
+    
