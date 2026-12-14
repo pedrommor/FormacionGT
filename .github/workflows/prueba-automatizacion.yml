@@ -6,8 +6,8 @@ on:
 jobs:
   prueba:
   runs-on: ubuntu-latest
-
   steps:
     - name: Comprobar funcionamiento
-    run: echo "GitHub Actions funciona correctamente"
+    run: |
+    echo "GitHub Actions funciona correctamente"
     
