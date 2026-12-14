@@ -7,6 +7,7 @@
  body {
             font-family: 'Montserrat', Arial, sans-serif;
             background: #f4f6f9;
+            background-image: linear-gradient(rgba(153, 177, 202, 0.7)), url("/img/fondo.jpg");
             color:#121E34;
             margin: 0;
             
@@ -15,11 +16,12 @@
         .box {
             max-width: 640px;
             margin: 35px auto;
-            background: white;
+            background: #003d7b;
+            color: white;
             padding: 30px;
             
             border-radius: 14px;
-            box-shadow: 0 3px 18px #0001
+            box-shadow: 0 3px 18px #0005
         }
 
         h1 {
@@ -34,6 +36,7 @@
 
         select,
         button {
+            font-family: inherit;
             box-sizing: border-box;
             width: 100%;
             padding: 13px;
@@ -91,12 +94,13 @@
      }
      footer p{
         margin: 1rem;
+        text-align: center;
      }
         footer ul {
             list-style: none;
            
             display: flex;
-            justify-content: flex-end;
+            justify-content: center;
             margin:0 2rem 2rem;
             gap: 1rem;
         }   
