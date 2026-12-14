@@ -5,7 +5,7 @@ const URL_JSON = "./formaciones.json";
 
 const selector = document.getElementById("sesion");
 const boton = document.getElementById("inscribir");
-const mensaje = document.getElementById("mensaje");
+const mensaje = document.getElementById("estado");
 
 let sesiones = [];
 
