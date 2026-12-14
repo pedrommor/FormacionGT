@@ -7,7 +7,7 @@
  body {
             font-family: 'Montserrat', Arial, sans-serif;
             background: #f4f6f9;
-            background-image: linear-gradient(rgba(153, 177, 202, 0.7)), url("/img/fondo.jpg");
+            background-image: linear-gradient(rgba(153, 177, 202, 0.7)), url("./img/fondo.jpg");
             color:#121E34;
             margin: 0;
             
