@@ -48,7 +48,10 @@
             border: 1px solid #8b97a8;
             background: white;
         }
-
+        .unico{
+            background:#003d7b;
+            color:white;
+        }
         button {
             border: 0;
             background: #2453a6;
