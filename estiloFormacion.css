@@ -67,8 +67,8 @@
 
         .note {
             font-size: 0.9rem;
-            color: #526176;
-            line-height: 1.5;
+            color: whitesmoke;
+            line-height: 1.5em;
         }
 
         .status {
@@ -76,6 +76,8 @@
             color: #9b3d16;
             margin: 2em 2em;
             text-align: center;
+            font-size:1.3em;
+            font-weight: 800;
         }
 
         a {
