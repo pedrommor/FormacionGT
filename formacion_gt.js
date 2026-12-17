@@ -1,4 +1,4 @@
-const CURSO = "GTEstimate Delfin";
+const CURSO = "Curso GTEstimate Delfin";
 
 // Marketing sustituirá esta ruta por la URL pública del JSON.
 const URL_JSON = "./formaciones.json";
